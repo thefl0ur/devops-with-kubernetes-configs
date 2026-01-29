@@ -9,13 +9,13 @@ namespace: production
 images:
 - name: azska/dvk_project_backend
   newName: azska/dvk_project_backend
-  newTag: 1e620b687b527c2199e3e4820de14c9db6348b14
+  newTag: 0b63d1126349eac778570608639cd607cd7c6ee9
 - name: azska/dvk_project_broadcaster
   newName: azska/dvk_project_broadcaster
-  newTag: 1e620b687b527c2199e3e4820de14c9db6348b14
+  newTag: 0b63d1126349eac778570608639cd607cd7c6ee9
 - name: azska/dvk_project_cronjob
   newName: azska/dvk_project_cronjob
-  newTag: 1e620b687b527c2199e3e4820de14c9db6348b14
+  newTag: 0b63d1126349eac778570608639cd607cd7c6ee9
 - name: azska/dvk_project_frontend
   newName: azska/dvk_project_frontend
-  newTag: 1e620b687b527c2199e3e4820de14c9db6348b14
+  newTag: 0b63d1126349eac778570608639cd607cd7c6ee9
